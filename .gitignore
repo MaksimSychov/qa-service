@@ -1,0 +1,4 @@
+target/
+*.db
+.idea/
+dependency-reduced-pom.xml
